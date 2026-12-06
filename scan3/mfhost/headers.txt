@@ -1,0 +1,12 @@
+HTTP/2 200 
+server: nginx
+date: Sun, 06 Dec 2026 20:29:03 GMT
+content-type: text/html
+vary: Accept-Encoding
+x-robots-tag: noindex, nofollow, nosnippet, noarchive
+content-security-policy-report-only: script-src 'self' 'unsafe-inline' 'unsafe-eval' yastatic.net *.yandex.ru *.adfox.ru yandex.ru yandex.com; frame-src 'self' *.mos.ru yandexadexchange.net *.yandexadexchange.net yastatic.net *.yandex.ru *.adfox.ru; object-src 'self'; report-uri /cspreportonly
+content-security-policy: default-src blob: 'self' *.mos.ru; img-src blob: data: 'self' *.mos.ru; font-src 'self' data:; script-src 'self' 'nonce-c7c7b4342cd3e83a8070c149c0289e46' 'strict-dynamic'; style-src 'self' 'strict-dynamic' 'unsafe-inline'; frame-src 'self' *.mos.ru; base-uri 'self'; connect-src 'self' https://w-81540.fp.kaspersky-labs.com https://w-81541.fp.kaspersky-labs.com *.mos.ru *.minedu.ru;
+cross-origin-embedder-policy: unsafe-none
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: cross-origin
+

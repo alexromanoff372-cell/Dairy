@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_diary_diary_main=self.webpackChunk_diary_diary_main||[]).push([[3208],{63208:(i,a,e)=>{e.r(a),e.d(a,{remoteMockDefinitions:()=>n});const n=[]}}]);
