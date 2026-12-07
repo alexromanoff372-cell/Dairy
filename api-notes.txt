@@ -6,3 +6,12 @@ class_unit_ids
 academic_year_id
 
 Связь параметров с endpoint пока не подтверждена.
+
+## /marks
+Параметры:
+- student_id — ID ученика
+- from — начальная дата
+- to — конечная дата
+- with_behavior_marks=true — поведенческие оценки
+Метод: GET (предположительно, явно не указан).
+Ответ: payload.
