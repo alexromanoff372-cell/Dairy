@@ -1,0 +1,8 @@
+API: /marks
+
+Найденные параметры:
+student_id
+class_unit_ids
+academic_year_id
+
+Связь параметров с endpoint пока не подтверждена.
